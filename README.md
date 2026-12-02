@@ -190,26 +190,24 @@ ORDER BY OrdersShippedAfterRequired DESC;
 
 ## 7. Screenshots of Analysis Results
 
-> _Note: Place the exported query screenshots in an `images/` folder (or the project root) to render them directly in GitHub._
-
 ### A. Data Validation Checks
 
 - **Total Orders (`16,282` rows):**
-  `screenshots/total_orders.png`
+  ![Summary]('screenshots/total_orders.png')
 
 - **Total Order Details (`609,283` rows):**
-  `screenshots/total_order_details.png`
+  ![Summary]('screenshots/total_order_details.png')
 
 - **Discount Range (`0.0` to `0.25`):**
-  `screenshots/discount_range.png`
+  ![Summary](`screenshots/discount_range.png`)
 
 ### B. Analytical Query Outputs
 
 - **Monthly Net Sales Trend (`136` months returned):**
-  `screenshots/monthly_net_sales.png`
+  ![Summary](`screenshots/monthly_net_sales.png`)
 
 - **Shipping Performance by Carrier (`3` carriers returned):**
-  `screenshots/shipping_performance.png`
+  ![Summary](`screenshots/shipping_performance.png`)
 
 - **Product Sales Analysis (`77` products exported):**
   Stored in `json/product_sales_analysis.json`.
