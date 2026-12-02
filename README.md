@@ -193,21 +193,21 @@ ORDER BY OrdersShippedAfterRequired DESC;
 ### A. Data Validation Checks
 
 - **Total Orders (`16,282` rows):**
-  ![Summary]('screenshots/total_orders.png')
+  ![Summary]('/screenshots/total_orders.png')
 
 - **Total Order Details (`609,283` rows):**
-  ![Summary]('screenshots/total_order_details.png')
+  ![Summary]('/screenshots/total_order_details.png')
 
 - **Discount Range (`0.0` to `0.25`):**
-  ![Summary](`screenshots/discount_range.png`)
+  ![Summary](`/screenshots/discount_range.png`)
 
 ### B. Analytical Query Outputs
 
 - **Monthly Net Sales Trend (`136` months returned):**
-  ![Summary](`screenshots/monthly_net_sales.png`)
+  ![Summary](`/screenshots/monthly_net_sales.png`)
 
 - **Shipping Performance by Carrier (`3` carriers returned):**
-  ![Summary](`screenshots/shipping_performance.png`)
+  ![Summary](`/screenshots/shipping_performance.png`)
 
 - **Product Sales Analysis (`77` products exported):**
   Stored in `json/product_sales_analysis.json`.
