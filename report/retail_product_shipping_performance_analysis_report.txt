@@ -1,0 +1,147 @@
+================================================================================
+RETAIL PRODUCT & SHIPPING PERFORMANCE ANALYSIS
+================================================================================
+
+1. PROJECT TITLE & BUSINESS CONTEXT
+--------------------------------------------------------------------------------
+Project Title: Retail Product & Shipping Performance Analysis
+Role: Junior Data Analyst
+
+Business Context:
+As a Junior Data Analyst at an online retail company selling a diverse catalog 
+of products, management has requested an evaluation of product sales 
+performance to identify which categories and individual items generate the 
+highest net revenue. Simultaneously, the operations team needs a review of the 
+order fulfillment and shipping process to monitor transit/processing times 
+across shipping carriers and identify orders shipped after the customer's 
+promised required date.
+
+Data Scope & Quality Verification:
+- Total Orders Analyzed: 16,282 orders (16,261 shipped orders with complete 
+  date records)
+- Total Order Line Items ("Order Details"): 609,283 rows
+- Discount Range Verified: 0.0 (0%) to 0.25 (25%)
+- Timeframe Covered: 136 months (starting July 2012)
+
+
+2. ANALYSIS OBJECTIVES & BUSINESS QUESTIONS
+--------------------------------------------------------------------------------
+Technical Objective:
+Utilize SQL Common Table Expressions (CTEs) to construct modular, multi-stage 
+analytical queries that separate line-level calculations from higher-level 
+business aggregations.
+
+Key Business Questions:
+1. Which product category generates the highest net sales value after discounts?
+2. Which individual products contribute the largest share of net sales?
+3. How does net sales revenue change from month to month?
+4. What is the average time from order placement to shipment by shipping carrier?
+5. How many orders were shipped after the customer's requested date?
+
+
+3. KEY FINDINGS & INSIGHTS
+--------------------------------------------------------------------------------
+
+A. Category Performance
+- Top Revenue-Generating Category: Beverages ($92,163,407.67 total net sales 
+  across 12 products), followed closely by Dairy Products ($65,118,076.77) and 
+  Meat/Poultry ($64,881,147.97).
+- Key Takeaway: Beverages leads all categories in net revenue, driven largely 
+  by premium, high-priced items rather than unusually high unit volume alone.
+
+  Category Summary (Aggregated from Product Sales):
+  1. Beverages       : $92,163,407.67 (2,428,961 units)
+  2. Dairy Products  : $65,118,076.77 (2,017,857 units)
+  3. Meat/Poultry    : $64,881,147.97 (1,211,192 units)
+  4. Confections     : $63,950,418.29 (2,630,411 units)
+  5. Condiments      : $55,878,698.79 (2,420,971 units)
+  6. Seafood         : $46,439,576.12 (2,414,052 units)
+  7. Produce         : $32,701,119.88 (1,210,224 units)
+  8. Grains/Cereals  : $28,568,530.34 (1,412,853 units)
+
+B. Product Performance
+- Top-Performing Product: "Côte de Blaye" (Beverages) is the #1 revenue 
+  contributor at $53,265,895.23 across 202,234 units sold—accounting for 
+  57.8% of total Beverages revenue and more than double the #2 product.
+- Top 5 Products by Net Sales:
+  1. Côte de Blaye (Beverages)           : $53,265,895.23 (202,234 units)
+  2. Thüringer Rostbratwurst (Meat)      : $24,623,469.23 (199,010 units)
+  3. Mishi Kobe Niku (Meat/Poultry)      : $19,423,037.50 (200,258 units)
+  4. Sir Rodney's Marmalade (Confections): $16,653,807.36 (205,637 units)
+  5. Carnarvon Tigers (Seafood)          : $12,604,671.88 (201,747 units)
+- Key Takeaway: Unit sales across all 77 products are remarkably consistent 
+  (ranging tightly between ~197,673 and ~206,213 units per product). Therefore, 
+  differences in net revenue are driven primarily by unit price and discount 
+  rates rather than sales volume.
+
+C. Monthly Sales Trends
+- Overall Pattern: Monthly net sales fluctuate noticeably from month to month 
+  across the 136-month dataset rather than following a uniform linear path.
+- Observed Early Period Trajectory (2012-07 to 2013-02):
+  * 2012-07: $2,066,219.40 (initial partial/starting month)
+  * 2012-08: $3,556,875.79 (+72.1% month-over-month surge)
+  * 2012-09: $3,440,144.98 (-3.3%)
+  * 2012-10: $3,201,529.96 (-6.9%)
+  * 2012-11: $2,980,494.74 (-6.9%)
+  * 2012-12: $3,577,936.85 (+20.0% year-end rebound)
+  * 2013-01: $3,075,418.29 (-14.0%)
+  * 2013-02: $2,964,192.86 (-3.6%)
+- Key Takeaway: Sales exhibit clear month-to-month variability, including a 
+  notable year-end peak in December 2012 ($3.58M) followed by a post-holiday 
+  dip in January and February 2013.
+
+D. Shipping Duration (OrderDate to ShippedDate)
+- Carrier Comparison: Average time from order placement to shipment is highly 
+  consistent across all three shipping carriers, averaging between 7.78 and 
+  7.92 days:
+  1. United Package   : 5,475 shipped orders | 7.78 avg days to ship
+  2. Federal Shipping : 5,455 shipped orders | 7.82 avg days to ship
+  3. Speedy Express   : 5,331 shipped orders | 7.92 avg days to ship
+- Key Takeaway: United Package has the fastest average processing/shipping 
+  turnaround (7.78 days), though the spread between the fastest and slowest 
+  carrier is only 0.14 days (~3.4 hours).
+
+E. Shipping Reliability (Orders Shipped After RequiredDate)
+- Total Late Shipments: Out of 16,261 shipped orders, 3,542 orders (21.78%) 
+  were shipped after the customer's RequiredDate:
+  1. United Package   : 1,187 orders after RequiredDate (21.68% of its shipments)
+  2. Federal Shipping : 1,182 orders after RequiredDate (21.67% of its shipments)
+  3. Speedy Express   : 1,173 orders after RequiredDate (22.00% of its shipments)
+- Key Takeaway: Roughly 1 in 5 orders across every carrier is shipped past its 
+  required date. Because the late-shipment rate is nearly identical across all 
+  three carriers (~21.7%–22.0%), delays likely stem from internal warehouse 
+  processing bottlenecks or aggressive required-date promises rather than a 
+  single underperforming carrier.
+
+
+4. ANALYTICAL LIMITATIONS
+--------------------------------------------------------------------------------
+- Simulated Dataset: Northwind is a simulated retail database designed for 
+  analytical training; patterns (such as uniform product unit volumes) reflect 
+  synthetic data generation rather than real-world consumer behavior.
+- Revenue vs. Profit: Net sales figures reflect gross order line revenue after 
+  discounts (`Quantity * UnitPrice * (1 - Discount)`), not net profit.
+- Missing Cost Data: The database lacks comprehensive cost of goods sold (COGS), 
+  warehouse handling costs, and carrier freight expense data needed to calculate 
+  profit margins.
+- Shipped Date vs. Delivery Date: `ShippedDate` records when an order leaves the 
+  warehouse, not when the customer physically receives the package.
+- Correlation vs. Causation in Carrier Metrics: Minor differences in average 
+  days to ship across carriers do not prove that a specific carrier caused 
+  delays, as internal order fulfillment speed, stock availability, and order 
+  lead times also influence `ShippedDate`.
+
+
+5. RECOMMENDATIONS
+--------------------------------------------------------------------------------
+1. Protect High-Margin Flagship SKUs: Ensure reliable inventory levels and 
+   targeted promotional strategies for top revenue drivers like "Côte de Blaye" 
+   and "Thüringer Rostbratwurst," as high-ticket items disproportionately drive 
+   top-line revenue.
+2. Audit Internal Fulfillment Lead Times: Since ~21.8% of orders miss their 
+   RequiredDate evenly across all carriers, operations should review internal 
+   warehouse picking/packing SLAs and adjust customer-facing delivery estimates.
+3. Align Inventory with Monthly Demand Swings: Plan inventory replenishment 
+   ahead of high-volume months (such as December peaks) to prevent stockouts 
+   that could further delay order shipments.
+================================================================================

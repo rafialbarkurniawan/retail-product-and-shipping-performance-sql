@@ -1,0 +1,464 @@
+[
+    {
+        "CategoryName": "Beverages",
+        "ProductName": "Côte de Blaye",
+        "Total_Net_Sales": 53265895.23,
+        "Total_Units_Sold": 202234
+    },
+    {
+        "CategoryName": "Meat/Poultry",
+        "ProductName": "Thüringer Rostbratwurst",
+        "Total_Net_Sales": 24623469.23,
+        "Total_Units_Sold": 199010
+    },
+    {
+        "CategoryName": "Meat/Poultry",
+        "ProductName": "Mishi Kobe Niku",
+        "Total_Net_Sales": 19423037.5,
+        "Total_Units_Sold": 200258
+    },
+    {
+        "CategoryName": "Confections",
+        "ProductName": "Sir Rodney's Marmalade",
+        "Total_Net_Sales": 16653807.36,
+        "Total_Units_Sold": 205637
+    },
+    {
+        "CategoryName": "Seafood",
+        "ProductName": "Carnarvon Tigers",
+        "Total_Net_Sales": 12604671.88,
+        "Total_Units_Sold": 201747
+    },
+    {
+        "CategoryName": "Dairy Products",
+        "ProductName": "Raclette Courdavault",
+        "Total_Net_Sales": 11216410.7,
+        "Total_Units_Sold": 204137
+    },
+    {
+        "CategoryName": "Produce",
+        "ProductName": "Manjimup Dried Apples",
+        "Total_Net_Sales": 10664768.65,
+        "Total_Units_Sold": 201319
+    },
+    {
+        "CategoryName": "Confections",
+        "ProductName": "Tarte au sucre",
+        "Total_Net_Sales": 9952936.07,
+        "Total_Units_Sold": 202010
+    },
+    {
+        "CategoryName": "Beverages",
+        "ProductName": "Ipoh Coffee",
+        "Total_Net_Sales": 9333374.7,
+        "Total_Units_Sold": 202968
+    },
+    {
+        "CategoryName": "Produce",
+        "ProductName": "Rössle Sauerkraut",
+        "Total_Net_Sales": 9252765.44,
+        "Total_Units_Sold": 202988
+    },
+    {
+        "CategoryName": "Confections",
+        "ProductName": "Schoggi Schokolade",
+        "Total_Net_Sales": 8829078.47,
+        "Total_Units_Sold": 201139
+    },
+    {
+        "CategoryName": "Condiments",
+        "ProductName": "Vegie-spread",
+        "Total_Net_Sales": 8810705.2,
+        "Total_Units_Sold": 200764
+    },
+    {
+        "CategoryName": "Condiments",
+        "ProductName": "Northwoods Cranberry Sauce",
+        "Total_Net_Sales": 8073652.0,
+        "Total_Units_Sold": 201894
+    },
+    {
+        "CategoryName": "Meat/Poultry",
+        "ProductName": "Alice Mutton",
+        "Total_Net_Sales": 7884412.38,
+        "Total_Units_Sold": 202304
+    },
+    {
+        "CategoryName": "Dairy Products",
+        "ProductName": "Queso Manchego La Pastora",
+        "Total_Net_Sales": 7684381.66,
+        "Total_Units_Sold": 202242
+    },
+    {
+        "CategoryName": "Grains/Cereals",
+        "ProductName": "Gnocchi di nonna Alice",
+        "Total_Net_Sales": 7646887.06,
+        "Total_Units_Sold": 201376
+    },
+    {
+        "CategoryName": "Dairy Products",
+        "ProductName": "Gudbrandsdalsost",
+        "Total_Net_Sales": 7230582.36,
+        "Total_Units_Sold": 200954
+    },
+    {
+        "CategoryName": "Dairy Products",
+        "ProductName": "Mozzarella di Giovanni",
+        "Total_Net_Sales": 7024050.13,
+        "Total_Units_Sold": 201931
+    },
+    {
+        "CategoryName": "Dairy Products",
+        "ProductName": "Camembert Pierrot",
+        "Total_Net_Sales": 6900443.48,
+        "Total_Units_Sold": 203154
+    },
+    {
+        "CategoryName": "Grains/Cereals",
+        "ProductName": "Wimmers gute Semmelknödel",
+        "Total_Net_Sales": 6688749.22,
+        "Total_Units_Sold": 201245
+    },
+    {
+        "CategoryName": "Meat/Poultry",
+        "ProductName": "Perth Pasties",
+        "Total_Net_Sales": 6561681.37,
+        "Total_Units_Sold": 200146
+    },
+    {
+        "CategoryName": "Confections",
+        "ProductName": "Gumbär Gummibärchen",
+        "Total_Net_Sales": 6391018.98,
+        "Total_Units_Sold": 204761
+    },
+    {
+        "CategoryName": "Dairy Products",
+        "ProductName": "Mascarpone Fabioli",
+        "Total_Net_Sales": 6381012.16,
+        "Total_Units_Sold": 199441
+    },
+    {
+        "CategoryName": "Seafood",
+        "ProductName": "Ikura",
+        "Total_Net_Sales": 6238723.34,
+        "Total_Units_Sold": 201318
+    },
+    {
+        "CategoryName": "Produce",
+        "ProductName": "Uncle Bob's Organic Dried Pears",
+        "Total_Net_Sales": 6118254.3,
+        "Total_Units_Sold": 203970
+    },
+    {
+        "CategoryName": "Condiments",
+        "ProductName": "Sirop d'érable",
+        "Total_Net_Sales": 5839809.6,
+        "Total_Units_Sold": 205005
+    },
+    {
+        "CategoryName": "Seafood",
+        "ProductName": "Nord-Ost Matjeshering",
+        "Total_Net_Sales": 5261378.98,
+        "Total_Units_Sold": 203314
+    },
+    {
+        "CategoryName": "Seafood",
+        "ProductName": "Gravad lax",
+        "Total_Net_Sales": 5244938.4,
+        "Total_Units_Sold": 201750
+    },
+    {
+        "CategoryName": "Condiments",
+        "ProductName": "Grandma's Boysenberry Spread",
+        "Total_Net_Sales": 5037487.0,
+        "Total_Units_Sold": 201515
+    },
+    {
+        "CategoryName": "Meat/Poultry",
+        "ProductName": "Pâté chinois",
+        "Total_Net_Sales": 4879418.4,
+        "Total_Units_Sold": 203486
+    },
+    {
+        "CategoryName": "Produce",
+        "ProductName": "Tofu",
+        "Total_Net_Sales": 4644738.99,
+        "Total_Units_Sold": 199834
+    },
+    {
+        "CategoryName": "Condiments",
+        "ProductName": "Chef Anton's Cajun Seasoning",
+        "Total_Net_Sales": 4370573.9,
+        "Total_Units_Sold": 198726
+    },
+    {
+        "CategoryName": "Dairy Products",
+        "ProductName": "Flotemysost",
+        "Total_Net_Sales": 4296610.53,
+        "Total_Units_Sold": 199990
+    },
+    {
+        "CategoryName": "Condiments",
+        "ProductName": "Chef Anton's Gumbo Mix",
+        "Total_Net_Sales": 4261021.35,
+        "Total_Units_Sold": 199627
+    },
+    {
+        "CategoryName": "Condiments",
+        "ProductName": "Louisiana Fiery Hot Pepper Sauce",
+        "Total_Net_Sales": 4245004.09,
+        "Total_Units_Sold": 201749
+    },
+    {
+        "CategoryName": "Dairy Products",
+        "ProductName": "Queso Cabrales",
+        "Total_Net_Sales": 4234846.77,
+        "Total_Units_Sold": 201751
+    },
+    {
+        "CategoryName": "Grains/Cereals",
+        "ProductName": "Gustaf's Knäckebröd",
+        "Total_Net_Sales": 4204728.36,
+        "Total_Units_Sold": 200234
+    },
+    {
+        "CategoryName": "Confections",
+        "ProductName": "Maxilaku",
+        "Total_Net_Sales": 4021924.6,
+        "Total_Units_Sold": 201154
+    },
+    {
+        "CategoryName": "Grains/Cereals",
+        "ProductName": "Ravioli Angelo",
+        "Total_Net_Sales": 3982093.05,
+        "Total_Units_Sold": 204251
+    },
+    {
+        "CategoryName": "Condiments",
+        "ProductName": "Gula Malacca",
+        "Total_Net_Sales": 3881146.69,
+        "Total_Units_Sold": 199636
+    },
+    {
+        "CategoryName": "Beverages",
+        "ProductName": "Chang",
+        "Total_Net_Sales": 3830510.96,
+        "Total_Units_Sold": 201802
+    },
+    {
+        "CategoryName": "Seafood",
+        "ProductName": "Inlagd Sill",
+        "Total_Net_Sales": 3822787.46,
+        "Total_Units_Sold": 201296
+    },
+    {
+        "CategoryName": "Seafood",
+        "ProductName": "Boston Crab Meat",
+        "Total_Net_Sales": 3681884.23,
+        "Total_Units_Sold": 200232
+    },
+    {
+        "CategoryName": "Beverages",
+        "ProductName": "Steeleye Stout",
+        "Total_Net_Sales": 3640338.0,
+        "Total_Units_Sold": 202366
+    },
+    {
+        "CategoryName": "Beverages",
+        "ProductName": "Chartreuse verte",
+        "Total_Net_Sales": 3634326.54,
+        "Total_Units_Sold": 202017
+    },
+    {
+        "CategoryName": "Beverages",
+        "ProductName": "Chai",
+        "Total_Net_Sales": 3632174.1,
+        "Total_Units_Sold": 201905
+    },
+    {
+        "CategoryName": "Beverages",
+        "ProductName": "Lakkalikööri",
+        "Total_Net_Sales": 3624706.44,
+        "Total_Units_Sold": 201478
+    },
+    {
+        "CategoryName": "Confections",
+        "ProductName": "Pavlova",
+        "Total_Net_Sales": 3521612.03,
+        "Total_Units_Sold": 201983
+    },
+    {
+        "CategoryName": "Condiments",
+        "ProductName": "Louisiana Hot Spiced Okra",
+        "Total_Net_Sales": 3504941.0,
+        "Total_Units_Sold": 206213
+    },
+    {
+        "CategoryName": "Confections",
+        "ProductName": "Valkoinen suklaa",
+        "Total_Net_Sales": 3259726.44,
+        "Total_Units_Sold": 200622
+    },
+    {
+        "CategoryName": "Condiments",
+        "ProductName": "Genen Shouyu",
+        "Total_Net_Sales": 3126197.33,
+        "Total_Units_Sold": 201697
+    },
+    {
+        "CategoryName": "Beverages",
+        "ProductName": "Outback Lager",
+        "Total_Net_Sales": 3064462.65,
+        "Total_Units_Sold": 204403
+    },
+    {
+        "CategoryName": "Seafood",
+        "ProductName": "Röd Kaviar",
+        "Total_Net_Sales": 2985232.2,
+        "Total_Units_Sold": 199042
+    },
+    {
+        "CategoryName": "Beverages",
+        "ProductName": "Sasquatch Ale",
+        "Total_Net_Sales": 2850604.4,
+        "Total_Units_Sold": 203667
+    },
+    {
+        "CategoryName": "Beverages",
+        "ProductName": "Laughing Lumberjack Lager",
+        "Total_Net_Sales": 2821394.8,
+        "Total_Units_Sold": 201541
+    },
+    {
+        "CategoryName": "Confections",
+        "ProductName": "NuNuCa Nuß-Nougat-Creme",
+        "Total_Net_Sales": 2812216.4,
+        "Total_Units_Sold": 200926
+    },
+    {
+        "CategoryName": "Grains/Cereals",
+        "ProductName": "Singaporean Hokkien Fried Mee",
+        "Total_Net_Sales": 2806097.0,
+        "Total_Units_Sold": 200520
+    },
+    {
+        "CategoryName": "Condiments",
+        "ProductName": "Original Frankfurter grüne Soße",
+        "Total_Net_Sales": 2622964.63,
+        "Total_Units_Sold": 201852
+    },
+    {
+        "CategoryName": "Seafood",
+        "ProductName": "Escargots de Bourgogne",
+        "Total_Net_Sales": 2617973.42,
+        "Total_Units_Sold": 197673
+    },
+    {
+        "CategoryName": "Confections",
+        "ProductName": "Chocolade",
+        "Total_Net_Sales": 2571692.21,
+        "Total_Units_Sold": 201732
+    },
+    {
+        "CategoryName": "Dairy Products",
+        "ProductName": "Gorgonzola Telino",
+        "Total_Net_Sales": 2542658.38,
+        "Total_Units_Sold": 203616
+    },
+    {
+        "CategoryName": "Confections",
+        "ProductName": "Scottish Longbreads",
+        "Total_Net_Sales": 2528089.0,
+        "Total_Units_Sold": 202349
+    },
+    {
+        "CategoryName": "Seafood",
+        "ProductName": "Spegesild",
+        "Total_Net_Sales": 2414631.0,
+        "Total_Units_Sold": 201277
+    },
+    {
+        "CategoryName": "Confections",
+        "ProductName": "Sir Rodney's Scones",
+        "Total_Net_Sales": 2026714.0,
+        "Total_Units_Sold": 202777
+    },
+    {
+        "CategoryName": "Condiments",
+        "ProductName": "Aniseed Syrup",
+        "Total_Net_Sales": 2021624.0,
+        "Total_Units_Sold": 202186
+    },
+    {
+        "CategoryName": "Produce",
+        "ProductName": "Longlife Tofu",
+        "Total_Net_Sales": 2020592.5,
+        "Total_Units_Sold": 202113
+    },
+    {
+        "CategoryName": "Seafood",
+        "ProductName": "Jack's New England Clam Chowder",
+        "Total_Net_Sales": 1930883.15,
+        "Total_Units_Sold": 200173
+    },
+    {
+        "CategoryName": "Seafood",
+        "ProductName": "Rogede sild",
+        "Total_Net_Sales": 1903891.68,
+        "Total_Units_Sold": 200461
+    },
+    {
+        "CategoryName": "Confections",
+        "ProductName": "Teatime Chocolate Biscuits",
+        "Total_Net_Sales": 1889691.42,
+        "Total_Units_Sold": 205487
+    },
+    {
+        "CategoryName": "Confections",
+        "ProductName": "Zaanse koeken",
+        "Total_Net_Sales": 1879296.08,
+        "Total_Units_Sold": 197889
+    },
+    {
+        "CategoryName": "Grains/Cereals",
+        "ProductName": "Tunnbröd",
+        "Total_Net_Sales": 1818605.7,
+        "Total_Units_Sold": 202136
+    },
+    {
+        "CategoryName": "Beverages",
+        "ProductName": "Rhönbräu Klosterbier",
+        "Total_Net_Sales": 1557138.99,
+        "Total_Units_Sold": 201021
+    },
+    {
+        "CategoryName": "Meat/Poultry",
+        "ProductName": "Tourtière",
+        "Total_Net_Sales": 1509129.09,
+        "Total_Units_Sold": 202688
+    },
+    {
+        "CategoryName": "Grains/Cereals",
+        "ProductName": "Filo Mix",
+        "Total_Net_Sales": 1421369.95,
+        "Total_Units_Sold": 203091
+    },
+    {
+        "CategoryName": "Seafood",
+        "ProductName": "Konbu",
+        "Total_Net_Sales": 1214608.44,
+        "Total_Units_Sold": 202499
+    },
+    {
+        "CategoryName": "Beverages",
+        "ProductName": "Guaraná Fantástica",
+        "Total_Net_Sales": 908257.36,
+        "Total_Units_Sold": 201959
+    },
+    {
+        "CategoryName": "Dairy Products",
+        "ProductName": "Geitost",
+        "Total_Net_Sales": 507120.63,
+        "Total_Units_Sold": 202944
+    }
+]
